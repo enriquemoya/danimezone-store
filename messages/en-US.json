@@ -1,0 +1,721 @@
+{
+  "common": {
+    "meta": {
+      "title": "DanimeZone",
+      "description": "TCG shop online store"
+    },
+    "brand": {
+      "name": "DanimeZone",
+      "short": "Danime"
+    },
+    "shopNow": "Shop now",
+    "viewAll": "View all",
+    "learnMore": "Learn more",
+    "pagination": {
+      "label": "Page {page} of {total}",
+      "prev": "Prev",
+      "next": "Next"
+    },
+    "footer": {
+      "label": "DanimeZone Online Store v1"
+    }
+  },
+  "navigation": {
+    "brand": {
+      "name": "DanimeZone",
+      "short": "Danime"
+    },
+    "items": {
+      "pokemon": "Pokemon",
+      "onePiece": "One Piece",
+      "yugioh": "Yu-Gi-Oh!",
+      "others": "Others",
+      "categories": "Categories",
+      "misc": "Misc",
+      "preorders": "Preorders",
+      "community": "Community"
+    },
+    "sections": {
+      "products": "Products",
+      "special": "Special",
+      "expansions": "Expansions"
+    },
+    "links": {
+      "sealed": "Sealed products",
+      "singles": "Single cards",
+      "accessories": "Accessories",
+      "newReleases": "New releases",
+      "preorders": "Preorders",
+      "bestSellers": "Best sellers",
+      "viewAllSets": "View all sets"
+    },
+    "expansions": {
+      "item1": "Latest set 1",
+      "item2": "Latest set 2",
+      "item3": "Latest set 3",
+      "empty": "No expansions yet"
+    },
+    "others": {
+      "digimon": "Digimon",
+      "magic": "Magic: The Gathering",
+      "gundam": "Gundam",
+      "more": "More TCGs"
+    },
+    "search": {
+      "placeholder": "Search catalog",
+      "open": "Open search",
+      "close": "Close search"
+    },
+    "cart": {
+      "label": "Cart"
+    },
+    "account": {
+      "label": "Account",
+      "menu": {
+        "profile": "Profile",
+        "orders": "Orders",
+        "logout": "Close session",
+        "signIn": "Sign in"
+      }
+    },
+    "menu": {
+      "status": "Main navigation menu",
+      "locked": "Menu locked"
+    },
+    "mobile": {
+      "title": "Menu",
+      "close": "Close",
+      "menu": "Menu",
+      "expand": "Open",
+      "collapse": "Close"
+    },
+    "switch": {
+      "es": "ES",
+      "en": "EN"
+    },
+    "taxonomy": {
+      "categories": "Categories",
+      "misc": "Misc"
+    }
+  },
+  "cart": {
+    "drawer": {
+      "title": "Your cart"
+    },
+    "page": {
+      "title": "Your cart",
+      "subtitle": "Review items and continue to checkout."
+    },
+    "summary": {
+      "title": "Summary",
+      "subtotal": "Subtotal",
+      "note": "Checkout is available with pay in store."
+    },
+    "actions": {
+      "add": "Add to cart",
+      "remove": "Remove",
+      "increment": "Increase quantity",
+      "decrement": "Decrease quantity",
+      "viewCart": "View cart",
+      "continueShopping": "Continue shopping",
+      "clear": "Clear cart",
+      "checkout": "Checkout"
+    },
+    "quantity": {
+      "label": "Quantity"
+    },
+    "priceUnavailable": "Price unavailable",
+    "imageFallbackAlt": "Product image placeholder",
+    "warnings": {
+      "pending": "Availability is updating. Quantity is not guaranteed.",
+      "unknown": "Availability is unknown. Quantity is not guaranteed.",
+      "outOfStock": "Out of stock"
+    },
+    "empty": {
+      "title": "Your cart is empty",
+      "subtitle": "Browse the catalog to add items."
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in",
+      "subtitle": "Get a magic link by email to access your account.",
+      "magicLinkHint": "Magic link is the default sign-in method for DanimeZone.",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@example.com",
+      "submit": "Send magic link",
+      "success": "Check your inbox for the magic link.",
+      "errorInvalid": "Enter a valid email address.",
+      "errorServer": "Unable to send the magic link right now."
+    },
+    "password": {
+      "hint": "Prefer using a password? You can sign in that way as well.",
+      "toggleToPassword": "Login with password",
+      "toggleToMagic": "Use magic link instead",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "submit": "Login with password",
+      "errorInvalid": "Email or password is incorrect.",
+      "errorServer": "Unable to sign in right now."
+    }
+  },
+  "account": {
+    "profilePrompt": {
+      "title": "Complete your profile",
+      "description": "Adding your details helps with orders, shipping, and account security.",
+      "primary": "Complete profile",
+      "secondary": "Later"
+    },
+    "profile": {
+      "title": "Your profile",
+      "subtitle": "Complete your details to prepare for future checkout.",
+      "personal": {
+        "title": "Personal details",
+        "description": "These details help us identify your account and orders.",
+        "firstName": "First name",
+        "lastName": "Last name",
+        "phone": "Phone (optional)",
+        "submit": "Save profile",
+        "success": "Profile updated.",
+        "errorInvalid": "Please complete the required fields.",
+        "errorServer": "Unable to save your profile."
+      },
+      "address": {
+        "title": "Address (optional)",
+        "street": "Street",
+        "externalNumber": "External number",
+        "internalNumber": "Internal number",
+        "postalCode": "Postal code",
+        "neighborhood": "Neighborhood",
+        "city": "City",
+        "state": "State",
+        "country": "Country",
+        "references": "Additional references"
+      },
+      "password": {
+        "title": "Password",
+        "description": "Optional: add a password for faster sign-in. Magic link will still work.",
+        "password": "Password",
+        "confirm": "Confirm password",
+        "submit": "Save password",
+        "success": "Password updated.",
+        "errorInvalid": "Passwords must match.",
+        "errorServer": "Unable to update password."
+      }
+    }
+  },
+  "landing": {
+    "hero": {
+      "title": "Premium TCG store for collectors and competitors",
+      "subtitle": "Explore curated sealed products, singles, and accessories across top TCGs.",
+      "primaryCta": "Shop catalog",
+      "secondaryCta": "Explore Pokemon",
+      "imageAlt": "TCG collectibles banner"
+    },
+    "featured": {
+      "title": "Featured products",
+      "subtitle": "Curated picks from the latest updates",
+      "empty": "No featured products available.",
+      "error": "Unable to load featured products. Please try again later."
+    },
+    "games": {
+      "title": "Shop by game",
+      "pokemon": "Booster boxes, singles, and accessories.",
+      "onePiece": "Decks, boosters, and collector staples.",
+      "yugioh": "Sealed product, staples, and accessories.",
+      "others": "Discover more TCGs and side games."
+    },
+    "community": {
+      "title": "Community and news",
+      "newsTitle": "Store updates",
+      "eventsTitle": "Events",
+      "communityTitle": "Community",
+      "placeholderLink": "Learn more",
+      "newsImageAlt": "News banner",
+      "eventsImageAlt": "Events banner",
+      "communityImageAlt": "Community banner"
+    },
+    "cta": {
+      "title": "Ready to explore the catalog?",
+      "primaryCta": "Browse catalog",
+      "secondaryCta": "See community"
+    }
+  },
+  "catalog": {
+    "title": "Catalog",
+    "subtitle": "Explore the latest sealed products, singles, and accessories.",
+    "filters": {
+      "title": "Filters",
+      "games": "Games",
+      "categories": "Categories",
+      "expansions": "Expansions",
+      "misc": "Miscellaneous",
+      "miscLabel": "Misc",
+      "category": "Category",
+      "game": "Game (optional)",
+      "allGames": "All games",
+      "allCategories": "All categories",
+      "allExpansions": "All expansions",
+      "allMisc": "All miscellaneous",
+      "expansion": "Expansion (optional)",
+      "price": "Price range",
+      "priceMin": "Min {value}",
+      "priceMax": "Max {value}",
+      "clear": "Clear filters",
+      "empty": "No results",
+      "noOptions": "No options",
+      "chips": "Active filters",
+      "chipClear": "Remove filter {value}",
+      "chipQuery": "Search: {value}",
+      "chipCategory": "Category: {value}",
+      "chipGame": "Game: {value}",
+      "chipAvailability": "Availability: {value}",
+      "chipPrice": "Price {min} - {max}"
+    },
+    "searchPlaceholder": "Search by product name",
+    "categoryPlaceholder": "Category (optional)",
+    "availabilityPlaceholder": "Availability (optional)",
+    "applyFilters": "Apply filters",
+    "empty": "No products match the current filters.",
+    "error": "Unable to load the catalog right now. Please try again later.",
+    "imageFallbackAlt": "Product image placeholder"
+  },
+  "product": {
+    "priceLabel": "Price",
+    "addToCart": "Add to cart",
+    "unavailable": "Unavailable",
+    "browseCatalog": "Browse catalog",
+    "inventoryNote": "Inventory availability reflects the latest known status and may change at checkout.",
+    "error": "Unable to load this product right now. Please try again later.",
+    "contactPrice": "Contact for price",
+    "view": "View"
+  },
+  "productDetail": {
+    "titleFallback": "Product",
+    "descriptionFallback": "Product information.",
+    "priceLabel": "Price",
+    "priceUnavailable": "Price unavailable",
+    "categoryLabel": "Category",
+    "gameLabel": "Game",
+    "relatedTitle": "You may also like",
+    "relatedEmpty": "No related products available.",
+    "errorTitle": "Unable to load product",
+    "errorBody": "Please try again later.",
+    "backToCatalog": "Back to catalog",
+    "imageAlt": "Image of {name}",
+    "imageFallbackAlt": "Product image placeholder"
+  },
+  "games": {
+    "pokemon": "Pokemon",
+    "onePiece": "One Piece",
+    "yugioh": "Yu-Gi-Oh!",
+    "other": "Other"
+  },
+  "availability": {
+    "available": "Available",
+    "low": "Limited availability",
+    "soldOut": "Out of stock",
+    "pending": "Updating",
+    "pendingSync": "Updating",
+    "inStock": "Available",
+    "lowStock": "Limited availability",
+    "outOfStock": "Out of stock"
+  },
+  "adminUsers": {
+    "title": "Users",
+    "subtitle": "Manage roles and status for customers and admins.",
+    "empty": "No users available.",
+    "error": "Unable to load users right now.",
+    "view": "View",
+    "nameFallback": "Unnamed user",
+    "contactFallback": "No contact info",
+    "columns": {
+      "name": "Name",
+      "role": "Role",
+      "status": "Status",
+      "action": "Action"
+    },
+    "pagination": {
+      "label": "Page {page} of {total}",
+      "prev": "Prev",
+      "next": "Next"
+    },
+    "detailTitle": "User detail",
+    "detailSubtitle": "Review profile details and update access.",
+    "fields": {
+      "name": "Name",
+      "contact": "Contact",
+      "role": "Role",
+      "status": "Status",
+      "birthDate": "Birth date"
+    },
+    "birthDateEmpty": "Not provided",
+    "updateTitle": "Update access",
+    "updateSubtitle": "Changes apply immediately after confirmation.",
+    "updateAction": "Update",
+    "updateError": "Unable to update this user right now.",
+    "roles": {
+      "CUSTOMER": "Customer",
+      "ADMIN": "Admin"
+    },
+    "statuses": {
+      "ACTIVE": "Active",
+      "DISABLED": "Disabled"
+    },
+    "confirm": {
+      "title": "Confirm changes",
+      "body": "Apply the selected role and status changes?",
+      "confirm": "Confirm",
+      "cancel": "Cancel"
+    }
+  },
+  "adminDashboard": {
+    "title": "Admin dashboard",
+    "subtitle": "Operational summary and quick actions.",
+    "cards": {
+      "pendingShipments": "Pending shipments",
+      "onlineSales": "Online sales total"
+    },
+    "links": {
+      "label": "Manage",
+      "users": "User management",
+      "inventory": "Inventory management",
+      "products": "Product management",
+      "taxonomies": "Catalog taxonomies",
+      "branches": "Pickup branches",
+      "orders": "Order management"
+    }
+  },
+  "adminInventory": {
+    "title": "Inventory",
+    "subtitle": "Adjust quantities and track stock levels.",
+    "search": "Search inventory",
+    "columns": {
+      "product": "Product",
+      "available": "Available",
+      "adjust": "Adjust"
+    },
+    "labels": {
+      "uncategorized": "Uncategorized"
+    },
+    "pagination": {
+      "prev": "Prev",
+      "next": "Next",
+      "pageSize": "Rows",
+      "sort": "Sort"
+    },
+    "sort": {
+      "updated": "Recently updated",
+      "name": "Name",
+      "available": "Available"
+    },
+    "actions": {
+      "delta": "Delta",
+      "reason": "Reason",
+      "apply": "Apply"
+    }
+  },
+  "adminProducts": {
+    "title": "Products",
+    "subtitle": "Review and update catalog products.",
+    "search": "Search products",
+    "columns": {
+      "product": "Product",
+      "category": "Category",
+      "action": "Action"
+    },
+    "labels": {
+      "uncategorized": "Uncategorized"
+    },
+    "actions": {
+      "edit": "Edit",
+      "save": "Save",
+      "create": "Create product"
+    },
+    "pagination": {
+      "prev": "Prev",
+      "next": "Next",
+      "pageSize": "Rows",
+      "sort": "Sort"
+    },
+    "sort": {
+      "updated": "Recently updated",
+      "name": "Name",
+      "price": "Price"
+    },
+    "detailTitle": "Edit product",
+    "createTitle": "Create product",
+    "createSubtitle": "Add a new product to the catalog.",
+    "fields": {
+      "displayName": "Display name",
+      "slug": "Slug",
+      "category": "Category",
+      "categoryNone": "Select a category",
+      "categoryId": "Category ID",
+      "expansion": "Expansion",
+      "expansionNone": "No expansion",
+      "game": "Game",
+      "gameNone": "Misc (no game)",
+      "price": "Price",
+      "imageUrl": "Image URL",
+      "shortDescription": "Short description",
+      "description": "Description",
+      "rarity": "Rarity",
+      "tags": "Tags",
+      "tagsHint": "comma-separated",
+      "availabilityState": "Availability state",
+      "isFeatured": "Featured",
+      "isActive": "Active",
+      "featuredOrder": "Featured order",
+      "reason": "Reason for change"
+    },
+    "games": {
+      "pokemon": "Pokemon",
+      "onePiece": "One Piece",
+      "yugioh": "Yu-Gi-Oh!",
+      "other": "Other"
+    }
+  },
+  "adminTaxonomies": {
+    "title": "Catalog taxonomies",
+    "subtitle": "Manage categories, games, expansions, and other tags.",
+    "search": "Search taxonomies",
+    "columns": {
+      "type": "Type",
+      "name": "Name",
+      "slug": "Slug",
+      "parent": "Parent",
+      "action": "Action"
+    },
+    "fields": {
+      "type": "Type",
+      "name": "Name",
+      "slug": "Slug",
+      "description": "Description",
+      "parentId": "Dependency",
+      "gameDependency": "Game",
+      "expansionDependency": "Expansion",
+      "releaseYear": "Release year",
+      "releaseMonth": "Release month",
+      "releaseEmpty": "Select",
+      "parentSelect": "Search parent game",
+      "parentEmpty": "Unassigned",
+      "noGamesFound": "No games found",
+      "noExpansionsFound": "No expansions found",
+      "labelEs": "Label ES",
+      "labelEn": "Label EN"
+    },
+    "types": {
+      "category": "Category",
+      "game": "Game",
+      "expansion": "Expansion",
+      "other": "Other"
+    },
+    "pagination": {
+      "prev": "Prev",
+      "next": "Next",
+      "pageSize": "Rows",
+      "sort": "Sort"
+    },
+    "sort": {
+      "name": "Name",
+      "type": "Type"
+    },
+    "actions": {
+      "create": "Create",
+      "edit": "Edit",
+      "save": "Save",
+      "delete": "Delete"
+    },
+    "modal": {
+      "createDescription": "Create a taxonomy and assign a parent game when type is expansion.",
+      "editDescription": "Edit taxonomy data and update localized labels."
+    }
+  },
+  "adminBranches": {
+    "title": "Pickup branches",
+    "subtitle": "Manage store pickup locations available for checkout.",
+    "fields": {
+      "name": "Branch name",
+      "address": "Address",
+      "city": "City",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "imageUrl": "Image URL"
+    },
+    "actions": {
+      "create": "Create branch",
+      "save": "Save",
+      "delete": "Delete"
+    },
+    "columns": {
+      "name": "Name",
+      "city": "City",
+      "address": "Address",
+      "coords": "Coordinates",
+      "action": "Action"
+    },
+    "errors": {
+      "createFailed": "Branch creation failed.",
+      "details": "Details: {detail}"
+    }
+  },
+  "checkout": {
+    "title": "Checkout",
+    "subtitle": "Confirm pickup details and pay in store.",
+    "status": {
+      "syncing": "Updating cart availability..."
+    },
+    "summary": {
+      "title": "Order summary",
+      "subtitle": "Pay in store. Inventory is reserved for 10 days.",
+      "subtotal": "Subtotal"
+    },
+    "branches": {
+      "title": "Pickup branch",
+      "select": "Select a pickup branch",
+      "empty": "No pickup branches are available right now."
+    },
+    "payment": {
+      "title": "Payment method",
+      "payInStore": "Pay in store",
+      "payInStoreHint": "Pay at the branch to complete your order.",
+      "payNow": "Pay now (coming soon)",
+      "payNowHint": "Online payments will be available soon."
+    },
+    "actions": {
+      "confirmPayInStore": "Confirm pay in store",
+      "submitting": "Placing order..."
+    },
+    "errors": {
+      "server": "Something went wrong. Please try again.",
+      "unauthorized": "Session expired. Please sign in again.",
+      "details": "Details: {detail}"
+    },
+    "revalidation": {
+      "title": "Cart updated",
+      "removed": "Some items were removed due to availability changes."
+    },
+    "empty": {
+      "title": "Your cart is empty",
+      "subtitle": "Add items before starting checkout.",
+      "action": "Browse catalog"
+    },
+    "success": {
+      "title": "Order placed",
+      "subtitle": "Pay in store to complete your order.",
+      "orderId": "Order ID",
+      "expires": "Expires on",
+      "backHome": "Back to home"
+    },
+    "imageFallbackAlt": "Product image placeholder"
+  },
+  "adminOrders": {
+    "title": "Orders",
+    "subtitle": "Manage order lifecycle and tracking.",
+    "detailTitle": "Order detail",
+    "empty": "No orders available.",
+    "customerFallback": "Unnamed customer",
+    "emailFallback": "No email",
+    "branch": "Pickup branch",
+    "branchFallback": "No branch",
+    "itemsTitle": "Order items",
+    "timelineTitle": "Status timeline",
+    "qty": "Qty: {value}",
+    "columns": {
+      "order": "Order",
+      "customer": "Customer",
+      "status": "Status",
+      "total": "Total",
+      "expires": "Expires",
+      "action": "Action"
+    },
+    "actions": {
+      "view": "View"
+    },
+    "filters": {
+      "search": "Search by email or ID",
+      "allStatuses": "All statuses",
+      "sortCreatedAt": "Newest",
+      "sortStatus": "Status",
+      "sortExpiresAt": "Expiration",
+      "sortSubtotal": "Subtotal",
+      "directionDesc": "Descending",
+      "directionAsc": "Ascending",
+      "apply": "Apply"
+    },
+    "pagination": {
+      "label": "Page {page} of {total}",
+      "prev": "Prev",
+      "next": "Next"
+    },
+    "transition": {
+      "title": "Update status",
+      "reason": "Reason (required for manual cancel)",
+      "submit": "Save status",
+      "confirmTitle": "Confirm status change",
+      "confirmBody": "This action will update the order and append a timeline event.",
+      "confirmAction": "Confirm",
+      "cancelAction": "Cancel",
+      "error": "Could not update order status."
+    },
+    "timeline": {
+      "initial": "Initial"
+    },
+    "statuses": {
+      "CREATED": "Created",
+      "PENDING_PAYMENT": "Pending payment",
+      "PAID": "Paid",
+      "READY_FOR_PICKUP": "Ready for pickup",
+      "SHIPPED": "Shipped",
+      "CANCELLED_EXPIRED": "Cancelled (expired)",
+      "CANCELLED_MANUAL": "Cancelled manually",
+      "CANCELED": "Cancelled"
+    }
+  },
+  "accountOrders": {
+    "title": "My orders",
+    "subtitle": "Review your order history and details.",
+    "detailTitle": "Order detail",
+    "error": "Orders could not be loaded right now.",
+    "errorDetail": "Order detail could not be loaded.",
+    "backToList": "Back to orders",
+    "empty": "You have no orders yet.",
+    "branch": "Pickup branch",
+    "branchFallback": "No branch",
+    "itemsTitle": "Order items",
+    "timelineTitle": "Status timeline",
+    "qty": "Qty: {value}",
+    "columns": {
+      "order": "Order",
+      "created": "Created",
+      "status": "Status",
+      "total": "Total",
+      "expires": "Expires",
+      "action": "Action"
+    },
+    "actions": {
+      "view": "View"
+    },
+    "pagination": {
+      "label": "Page {page} of {total}",
+      "prev": "Prev",
+      "next": "Next"
+    },
+    "timeline": {
+      "initial": "Initial"
+    },
+    "statuses": {
+      "CREATED": "Created",
+      "PENDING_PAYMENT": "Pending payment",
+      "PAID": "Paid",
+      "READY_FOR_PICKUP": "Ready for pickup",
+      "SHIPPED": "Shipped",
+      "CANCELLED_EXPIRED": "Cancelled (expired)",
+      "CANCELLED_MANUAL": "Cancelled manually",
+      "CANCELED": "Cancelled"
+    }
+  }
+}
